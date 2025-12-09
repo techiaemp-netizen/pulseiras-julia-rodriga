@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulseiras da Julia Rodriga</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;600&display=swap');
+
+        :root {
+            --primary: #ff69b4; /* Rosa Choque */
+            --secondary: #4169e1; /* Azul Royal */
+            --background: #fdf2f8; /* Rosa bem clarinho */
+            --text: #333;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Fredoka', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background);
+            color: var(--text);
+            text-align: center;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            padding: 40px 20px;
+            color: var(--white);
+            border-bottom-left-radius: 50% 20px;
+            border-bottom-right-radius: 50% 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+        }
+
+        p.slogan {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            font-weight: 300;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1000px; /* Aumentado para caber mais cards */
+            margin: 40px auto;
+            padding: 0 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px; /* Espaço entre os cards */
+        }
+
+        /* Cartão do Produto */
+        .product-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            width: 300px; /* Largura fixa para os cards */
+            border: 3px solid var(--secondary);
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Simulação da Imagem (Local onde a foto vai ficar) */
+        .photo-frame {
+            width: 100%;
+            height: 300px;
+            background-color: #eee;
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+            position: relative;
+        }
+        
+        /* CSS para usar as imagens carregadas se estivessem na mesma pasta */
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .price-tag {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+        }
+
+        .description {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        /* Botão de Compra */
+        .btn-buy {
+            background-color: #25D366; /* Cor do WhatsApp */
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            display: inline-block;
+            transition: background-color 0.3s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-buy:hover {
+            background-color: #1ebe57;
+        }
+
+        /* Rodapé */
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .emoji {
+            font-size: 1.5rem;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Pulseiras da Julia Rodriga</h1>
+        <p class="slogan">Estilo, cor e diversão para você! ✨</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- Cartão do Produto 1: Loom Band -->
+        <div class="product-card">
+            <div class="photo-frame">
+                <img src="images/bracelet_1.png" alt="Pulseira Trançada Colorida (Loom Band)">
+            </div>
+            
+            <h2>Pulseira Trançada Colorida</h2>
+            <div class="price-tag">R$ 3,00</div>
+            <p class="description">
+                Modelo clássico trançado em rosa, azul e amarelo. Super divertida, elástica e resistente. Perfeita para o dia a dia!
+            </p>
+
+            <a href="https://wa.me/5500000000000?text=Oi+Julia!+Eu+quero+comprar+a+Pulseira+Trançada+Colorida+de+R%24+3%2C00!" class="btn-buy" target="_blank">
+                <span class="emoji">📱</span> Comprar no WhatsApp
+            </a>
+        </div>
+
+        <!-- Cartão do Produto 2: Kit Amizade -->
+        <div class="product-card">
+            <div class="photo-frame">
+                <img src="images/bracelet_2.png" alt="Kit Amizade Colorida (Fio e Miçangas)">
+            </div>
+            
+            <h2>Kit Amizade Colorida</h2>
+            <div class="price-tag">R$ 3,00</div>
+            <p class="description">
+                Conjunto de pulseiras de miçangas e fio, com cores vibrantes. Ideal para presentear ou usar em conjunto. O preço é por unidade!
+            </p>
+
+            <a href="https://wa.me/5500000000000?text=Oi+Julia!+Eu+quero+comprar+o+Kit+Amizade+Colorida+de+R%24+3%2C00!" class="btn-buy" target="_blank">
+                <span class="emoji">📱</span> Comprar no WhatsApp
+            </a>
+        </div>
+
+        <!-- Cartão do Produto 3: Delicada com Coração -->
+        <div class="product-card">
+            <div class="photo-frame">
+                <img src="images/bracelet_3.png" alt="Pulseira Delicada com Pingente de Coração">
+            </div>
+            
+            <h2>Pulseira Delicada com Coração</h2>
+            <div class="price-tag">R$ 3,00</div>
+            <p class="description">
+                Pulseira elegante de miçangas iridescentes com um lindo pingente de coração dourado. Um toque de brilho e sofisticação.
+            </p>
+
+            <a href="https://wa.me/5500000000000?text=Oi+Julia!+Eu+quero+comprar+a+Pulseira+Delicada+com+Coração+de+R%24+3%2C00!" class="btn-buy" target="_blank">
+                <span class="emoji">📱</span> Comprar no WhatsApp
+            </a>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Feito com ❤️ pela Julia Rodriga.</p>
+        <p>Entregas a combinar!</p>
+    </footer>
+
+</body>
+</html>
